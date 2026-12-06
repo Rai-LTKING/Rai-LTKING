@@ -30,13 +30,17 @@ I work at the intersection of software engineering and visual craft: building we
     <td width="50%" valign="top">
       <h4>01 · <a href="https://touchmyoc.space">TouchMyOC</a></h4>
       <p>
-        A web platform &amp; Android widget app that brings static Original Characters (<b>OCs</b>) to life as real-time <b>interactive 2D Spine characters</b> — featuring touch-triggered expressions, voice lines, 3D profile cards, and a 100% human-crafted interactive commission showcase.
+        A cross-platform ecosystem — <b>Web</b>, <b>Windows desktop app</b> &amp; <b>Android app</b> — that brings static Original Characters (<b>OCs</b>) to life as real-time <b>interactive 2D Spine characters</b>, featuring touch-triggered expressions, voice lines, 3D profile cards, and a 100% human-crafted interactive commission showcase.
       </p>
+      <ul>
+        <li><b>Desktop (Windows)</b> — live OC wallpapers behind desktop icons, drag-and-drop widgets, music-reactive animation, smart pause and encrypted offline mode; rendered natively on DirectX 12 to stay light on RAM.</li>
+        <li><b>Mobile (Android)</b> — animated home-screen widgets, touchable live wallpapers, QR sign-in and MP4 export of OC animations.</li>
+      </ul>
       <p>
         <img src="https://img.shields.io/badge/Role-Solo_Developer_%26_Animator-88131E?style=flat-square&labelColor=141417" alt="Role" />
       </p>
       <p>
-        <code>Next.js</code> · <code>TypeScript</code> · <code>Pixi.js</code> · <code>Spine 2D</code> · <code>Three.js</code> · <code>Supabase</code> · <code>Cloudflare R2</code> · <code>Android</code>
+        <code>Next.js</code> · <code>TypeScript</code> · <code>Pixi.js</code> · <code>Spine 2D</code> · <code>Three.js</code> · <code>Supabase</code> · <code>Cloudflare R2</code> · <code>Tauri</code> · <code>Rust (wgpu)</code> · <code>React Native (Expo)</code> · <code>Android</code>
       </p>
       <p>
         <a href="https://touchmyoc.space">Explore Platform ↗</a>
@@ -47,14 +51,18 @@ I work at the intersection of software engineering and visual craft: building we
       <p>
         <b>Graduation Thesis</b> — An intelligent cross-platform <b>microservices</b> LMS (Web &amp; Mobile) featuring a RAG-based AI Tutor, personalized mastery-driven learning paths, early-warning Learning Analytics, and a real-time collaborative workspace.
       </p>
+      <ul>
+        <li><b>Web</b> — Next.js app for students, instructors and admins, live on Vercel.</li>
+        <li><b>Mobile</b> — React Native (Expo) app for Android &amp; iOS with the same three roles.</li>
+      </ul>
       <p>
         <img src="https://img.shields.io/badge/Scope-Graduation_Thesis-9A7B3E?style=flat-square&labelColor=141417" alt="Graduation Thesis" />
       </p>
       <p>
-        <code>Next.js</code> · <code>React Native</code> · <code>Express</code> · <code>FastAPI</code> · <code>PostgreSQL</code> · <code>Redis</code> · <code>RabbitMQ</code> · <code>Qdrant</code>
+        <code>Next.js</code> · <code>React Native (Expo)</code> · <code>Express</code> · <code>FastAPI</code> · <code>PostgreSQL</code> · <code>Redis</code> · <code>RabbitMQ</code> · <code>Qdrant</code>
       </p>
       <p>
-        <a href="https://github.com/Rai-LTKING/ai-adaptive-learning-platform">View Repository ↗</a>
+        <a href="https://ai-adaptive-learning-platform-three.vercel.app">Live Demo ↗</a> &nbsp;·&nbsp; <a href="https://github.com/Rai-LTKING/ai-adaptive-learning-platform">View Repository ↗</a>
       </p>
     </td>
   </tr>
@@ -102,6 +110,9 @@ I work at the intersection of software engineering and visual craft: building we
 ![Java](https://img.shields.io/badge/-Java-141417?style=flat-square&logo=openjdk&logoColor=DC2626)
 ![Next.js](https://img.shields.io/badge/-Next.js-141417?style=flat-square&logo=nextdotjs&logoColor=F5F5F4)
 ![React Native](https://img.shields.io/badge/-React_Native-141417?style=flat-square&logo=react&logoColor=D4AF37)
+![Expo](https://img.shields.io/badge/-Expo-141417?style=flat-square&logo=expo&logoColor=F5F5F4)
+![Tauri](https://img.shields.io/badge/-Tauri-141417?style=flat-square&logo=tauri&logoColor=D4AF37)
+![Rust](https://img.shields.io/badge/-Rust-141417?style=flat-square&logo=rust&logoColor=DC2626)
 ![Node.js](https://img.shields.io/badge/-Node.js-141417?style=flat-square&logo=nodedotjs&logoColor=D4AF37)
 ![FastAPI](https://img.shields.io/badge/-FastAPI-141417?style=flat-square&logo=fastapi&logoColor=DC2626)
 ![Spring Boot](https://img.shields.io/badge/-Spring_Boot-141417?style=flat-square&logo=springboot&logoColor=D4AF37)
